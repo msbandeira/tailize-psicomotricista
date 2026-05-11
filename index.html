@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailize Vessozzi | Psicopedagogia e Psicomotricidade</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #2f3a2f;
+            background: #f8f7f2;
+            line-height: 1.6
+        }
+
+        .brand{
+            display:flex;
+            align-items:center;
+            gap:14px;
+        }
+
+        .brand img{
+            width:54px;
+            height:54px;
+            object-fit:contain;
+            border-radius:12px;
+        }
+
+        .brand strong{
+            font-size:22px;
+            color:#2f3a2f;
+            letter-spacing:.3px;
+            font-weight:700;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: #fff;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+            z-index: 9
+        }
+
+        nav a {
+            margin: 0 12px;
+            color: #44513e;
+            text-decoration: none;
+            font-weight: 600
+        }
+
+        .btn {
+            background: #7c8f63;
+            color: #fff;
+            padding: 14px 24px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            gap: 40px;
+            align-items: center;
+            padding: 80px 5%
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            line-height: 1.1;
+            color: #2f3a2f
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin: 18px 0;
+            color: #566356
+        }
+
+        .section {
+            padding: 70px 5%
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px
+        }
+
+        .card {
+            background: #fff;
+            padding: 28px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .05)
+        }
+
+        h2 {
+            font-size: 38px;
+            margin-bottom: 18px;
+            color: #2f3a2f
+        }
+
+        .muted {
+            color: #667366
+        }
+
+        .proof {
+            background: #eef1e7
+        }
+
+        .faq .item {
+            background: #fff;
+            margin-bottom: 12px;
+            padding: 18px;
+            border-radius: 14px
+        }
+
+        .cta {
+            background: linear-gradient(135deg, #7c8f63, #9aad81);
+            color: #fff;
+            text-align: center;
+            border-radius: 24px;
+            padding: 60px 5%
+        }
+
+        .footer {
+            background: #263126;
+            color: #fff;
+            padding: 40px 5%
+        }
+
+        .imgbox img {
+            width: 100%;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, .12)
+        }
+
+        @media(max-width:900px) {
+            .hero {
+                grid-template-columns: 1fr
+            }
+
+            .hero h1 {
+                font-size: 38px
+            }
+
+            header {
+                flex-direction: column;
+                gap: 12px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="brand"><!-- esta imagem aqui --><img src="logo.png" alt="Logo Tailize Vessozzi"><strong>Tailize Vessozzi</strong></div>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#beneficios">Benefícios</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+        <a href="#contato" class="btn">Agendar Avaliação</a>
+    </header>
+    <section class="hero">
+        <div>
+            <h1>Desenvolvimento infantil com acolhimento, estratégia e resultados reais.</h1>
+            <p>Atendimento especializado em psicopedagogia e psicomotricidade para crianças TEA, com plano terapêutico
+                individualizado e olhar humano de quem também vive essa jornada.</p>
+            <a class="btn" href="#contato">Quero Falar no WhatsApp</a>
+        </div>
+        <div class="imgbox">
+            <!-- esta imagem aqui -->
+            <img src="tailize.png" alt="Profissional Tailize Vessozzi">
+        </div>
+    </section>
+    <section class="section" id="sobre">
+        <h2>Cuidado profissional com empatia verdadeira</h2>
+        <p class="muted">Tailize Vessozzi une conhecimento técnico e experiência real como mãe atípica para compreender
+            as necessidades da criança e da família. Cada atendimento respeita o ritmo individual e transforma desafios
+            em evolução contínua.</p>
+    </section>
+    <section class="section" id="servicos">
+        <h2>Serviços Especializados</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Avaliação Inicial</h3>
+                <p>Mapeamento completo de necessidades cognitivas, motoras e comportamentais.</p>
+            </div>
+            <div class="card">
+                <h3>Psicopedagogia</h3>
+                <p>Intervenções para aprendizagem, atenção, linguagem e autonomia escolar.</p>
+            </div>
+            <div class="card">
+                <h3>Psicomotricidade</h3>
+                <p>Estímulo motor, coordenação, organização corporal e integração sensorial.</p>
+            </div>
+            <div class="card">
+                <h3>Pacotes Mensais</h3>
+                <p>Plano contínuo com sessões recorrentes e acompanhamento da evolução.</p>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="beneficios">
+        <h2>O que sua família conquista</h2>
+        <div class="cards">
+            <div class="card">
+                <p>✔ Mais autonomia nas rotinas</p>
+            </div>
+            <div class="card">
+                <p>✔ Melhor desenvolvimento motor e cognitivo</p>
+            </div>
+            <div class="card">
+                <p>✔ Mais segurança para pais e responsáveis</p>
+            </div>
+            <div class="card">
+                <p>✔ Evolução acompanhada de forma clara</p>
+            </div>
+        </div>
+    </section>
+    <section class="section proof">
+        <h2>Confiança construída no atendimento</h2>
+        <div class="cards">
+            <div class="card"><strong>Atendimento Humanizado</strong>
+                <p>Escuta ativa e acolhimento real da família.</p>
+            </div>
+            <div class="card"><strong>Plano Individual</strong>
+                <p>Cada criança recebe metas próprias e acompanhamento contínuo.</p>
+            </div>
+            <div class="card"><strong>Comunicação Clara</strong>
+                <p>Orientações práticas para aplicar em casa.</p>
+            </div>
+        </div>
+    </section>
+    <section class="section">
+        <h2>Principais dúvidas respondidas</h2>
+        <div class="cards">
+            <div class="card">
+                <p><strong>Meu filho precisa de diagnóstico fechado?</strong><br>Não necessariamente. A avaliação
+                    inicial orienta o melhor caminho.</p>
+            </div>
+            <div class="card">
+                <p><strong>Quanto tempo leva para ver resultados?</strong><br>Cada caso é único, mas consistência gera
+                    evolução progressiva.</p>
+            </div>
+            <div class="card">
+                <p><strong>Os pais participam?</strong><br>Sim. A família é parte essencial do processo.</p>
+            </div>
+        </div>
+    </section>
+    <section class="section cta" id="contato">
+        <h2 style="color:#fff">Dê o próximo passo no desenvolvimento do seu filho</h2>
+        <p>Agende uma conversa inicial e descubra o plano ideal para sua criança.</p><br>
+        <a class="btn" style="background:#fff;color:#556644" href="#">Chamar no WhatsApp</a>
+    </section>
+    <section class="section faq" id="faq">
+        <h2>Perguntas Frequentes</h2>
+        <div class="item">Quais idades atende? Crianças em fase de desenvolvimento e alfabetização.</div>
+        <div class="item">Atende online? Pode ser incluído conforme necessidade.</div>
+        <div class="item">Como funcionam os pacotes? Sessões mensais com frequência planejada.</div>
+    </section>
+    <footer class="footer">
+        <p><strong>Tailize Vessozzi</strong> — Avaliação Psicopedagógica & Intervenção</p>
+        <p>Instagram | WhatsApp | Endereço | Horários</p>
+    </footer>
+</body>
+
+</html>
